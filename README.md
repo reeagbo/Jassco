@@ -10,6 +10,10 @@ is also published as a self-contained ZIP: download it, extract it, edit
 `input.js`, run the compiler, and use the generated `output.asm` with your
 preferred Z80 assembler/emulator.
 
+## Resuming development
+
+Read [WHERE_WE_ARE.md](WHERE_WE_ARE.md) first; [docs/TICKETS.md](docs/TICKETS.md) is the canonical development backlog.
+
 ## Quick Start
 
 1. Download the latest ZIP from `software/` or from the GitHub release page.
